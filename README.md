@@ -68,8 +68,8 @@ The app will be available at `http://localhost:8080`.
 
 ### Services
 
-| Service     | Container Name       | Port (host:container) | Purpose                     |
-|-------------|-----------------------|-------------------------|------------------------------|
+| Service     | Container Name        | Port (host:container)   | Purpose                       |
+|-------------|-----------------------|-------------------------|------------------------------ |
 | web         | halal_php_app         | 8080:80                 | PHP application               |
 | db          | halal_mysql           | (internal only) 3306    | MySQL database                |
 | phpmyadmin  | halal_phpmyadmin      | 8234:80                 | Database administration UI    |
